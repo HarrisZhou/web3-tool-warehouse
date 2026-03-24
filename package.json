@@ -1,0 +1,26 @@
+{
+  "name": "web3-tool-warehouse",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/server.js",
+  "scripts": {
+    "start:dev": "concurrently \"npm run start:dev --workspace service\" \"npm run start:dev --workspace client\"",
+    "start": "npm run start --workspaces",
+    "build": "npm run build --workspaces",
+    "clear": "npm run clear --workspaces && rm -rf node_modules && rm -rf dist"
+  },
+  "workspaces": [
+    "client",
+    "service"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
